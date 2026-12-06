@@ -1,0 +1,64 @@
+#1. When run git log --oneline
+8b9a2bf (HEAD -> main) refactored footer using <footer>
+428dae0 (feature/footer) refactor footer using <footer>
+e296315 git merge --no-ff feature/content Merge branch 'feature/content'
+4398af6 (feature/content) refactor content using <main>, <section>, and <article>
+d019505 refactored header using header
+a280cfc (feature/header) refactor header using <header>
+94cbdad add Legacy code
+60bb994 add README.md
+
+#2. When run git log --graph
+*   commit 8b9a2bf385bda8f72e36a3035038eef00600f3f7 (HEAD -> main)
+|\  Merge: e296315 428dae0
+| | Author: hieupdm-cyber <sp.hieupdm@gmail.com>
+| | Date:   Sun Dec 6 18:26:17 2026 +0700
+| | 
+| |     refactored footer using <footer>
+| | 
+| * commit 428dae01a87b5fc6904ba843879a13fa21a43257 (feature/footer)
+|/  Author: hieupdm-cyber <sp.hieupdm@gmail.com>
+|   Date:   Sun Dec 6 18:25:47 2026 +0700
+|   
+|       refactor footer using <footer>
+|   
+*   commit e29631594719afe6dc6ec36239edfb4ef1edfb1b
+|\  Merge: d019505 4398af6
+| | Author: hieupdm-cyber <sp.hieupdm@gmail.com>
+| | Date:   Sun Dec 6 18:22:57 2026 +0700
+| | 
+| |     git merge --no-ff feature/content
+| |     Merge branch 'feature/content'
+| | 
+| * commit 4398af6ee02e66b664a34db66d5cb42be29856b7 (feature/content)
+|/  Author: hieupdm-cyber <sp.hieupdm@gmail.com>
+|   Date:   Sun Dec 6 18:15:58 2026 +0700
+|   
+|       refactor content using <main>, <section>, and <article>
+|   
+*   commit d019505416ace8a93b7486160dc309717d289440
+|\  Merge: 94cbdad a280cfc
+| | Author: hieupdm-cyber <sp.hieupdm@gmail.com>
+| | Date:   Sun Dec 6 18:09:51 2026 +0700
+| | 
+| |     refactored header using header
+| | 
+| * commit a280cfc7e79a1b2537deceb6c62b2f2fdc3bc449 (feature/header)
+|/  Author: hieupdm-cyber <sp.hieupdm@gmail.com>
+|   Date:   Sun Dec 6 18:07:57 2026 +0700
+|   
+|       refactor header using <header>
+| 
+* commit 94cbdad86c0e242658607ea4ffbe95d2dd2f630f
+| Author: hieupdm-cyber <sp.hieupdm@gmail.com>
+| Date:   Sun Dec 6 15:43:10 2026 +0700
+| 
+|     add Legacy code
+| 
+* commit 60bb994849de4f7f5fc19fb9dce01c0efca3145d
+  Author: hieupdm-cyber <sp.hieupdm@gmail.com>
+  Date:   Sun Dec 6 15:41:15 2026 +0700
+  
+      add README.md
+
+#3. Git history
